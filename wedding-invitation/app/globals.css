@@ -1,0 +1,24 @@
+@import "tailwindcss";
+@theme { --color-ivory:#f8f1e1; --color-champagne:#f1e3cd; --color-blush:#f3d5cd; --color-sage:#8d9c81; --color-ink:#4f5844;
+  --font-serif:var(--f-serif),Georgia,serif; --font-script:var(--f-script),cursive; }
+html{scroll-behavior:smooth}
+body{background:var(--color-ivory) repeating-linear-gradient(90deg,#0000 0 3px,#8a785008 3px 4px);color:var(--color-ink);font-family:var(--font-serif);font-size:1.2rem;line-height:1.6}
+section{max-width:38rem;margin:auto;padding:5rem 1.5rem;text-align:center}
+h2{font-family:var(--font-script);font-size:clamp(2.6rem,11vw,3.6rem);line-height:1.2;margin-bottom:1.5rem}
+.frame{border:1px solid var(--color-sage);outline:1px solid var(--color-sage);outline-offset:5px;border-radius:999px 999px 4px 4px;overflow:hidden;box-shadow:0 14px 30px -18px #4f584488}
+.btn{display:inline-block;border:1px solid var(--color-ink);padding:.6rem 1.6rem;cursor:pointer}
+.btn:hover{background:var(--color-ink);color:var(--color-ivory)}
+.field{width:100%;background:#fffc;border:1px solid var(--color-sage);padding:.6rem .8rem;margin-top:.25rem}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+section{position:relative;padding:8rem 3.2rem 4rem;background:url(/art/vine.svg) left top/44px repeat-y,url(/art/vine.svg) right top/44px repeat-y}
+section::before{content:"";position:absolute;inset:0 0 auto;height:56px;background:url(/art/band.svg) repeat-x}
+section:nth-of-type(even){background-color:#e6e9dc}
+section:nth-of-type(3n){background-color:#f7e6dd}
+.door{position:absolute;top:0;bottom:0;width:50.3%;background:#f8f1e1;--x:100%;-webkit-mask:radial-gradient(80% 24% at var(--x) 33%,#0000 99%,#000);mask:radial-gradient(80% 24% at var(--x) 33%,#0000 99%,#000)}
+.door-l{left:0}.door-r{right:0;--x:0%}
+.ring{position:absolute;top:8%;height:50%;width:88%;border:12px double #b9a58c}
+.door-l .ring{right:0;border-right:0;border-radius:100% 0 0 100%/50% 0 0 50%}
+.door-r .ring{left:0;border-left:0;border-radius:0 100% 100% 0/0 50% 50% 0}
+.door .vine{position:absolute;top:0;bottom:0;width:70px;background:url(/art/vine.svg) center top/70px repeat-y}
+.door-l .vine{left:0}.door-r .vine{right:0;transform:scaleX(-1)}
